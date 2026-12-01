@@ -10,3 +10,8 @@ it("shows examples in networks help", () => {
   expect(help).toContain("Examples:");
   expect(help).toContain("flisk networks --stack shop");
 });
+
+it("shows every registered alias in the usage line", () => {
+  const help = networksCommand.helpInformation();
+  expect(help).toContain("Usage: flisk networks|urls|traefik");
+});
