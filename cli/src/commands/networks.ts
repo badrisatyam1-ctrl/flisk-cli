@@ -325,7 +325,6 @@ export const networksCommand = addProjectOption(
   .description(
     "Show service URLs: Traefik routes, or localhost addresses in a local-process project",
   )
-  .usage("networks|urls|traefik [options]")
   .alias("urls")
   .alias("traefik")
   .option("-s, --stack <stack>", "Filter by stack name")
